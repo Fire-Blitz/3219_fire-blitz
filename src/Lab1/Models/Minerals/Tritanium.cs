@@ -1,3 +1,6 @@
 namespace Itmo.ObjectOrientedProgramming.Lab1.Models.Minerals;
 
-public record Tritanium() : Mineral("Tritanium");
+public partial record Mineral
+{
+    public static Mineral Tritanium { get; } = new Mineral("Tritanium");
+}
