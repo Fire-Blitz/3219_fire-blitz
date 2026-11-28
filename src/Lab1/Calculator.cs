@@ -69,8 +69,8 @@ public sealed class Calculator
 
     private string? FindRejection(Contract contract, decimal flightHours)
     {
-        MineralAmount? unpricedOutput = contract.Belt.Ore.PortionOutput
-            .FirstOrDefault(amount => !contract.Prices.HasPriceFor(amount.Mineral));
+        MineralAmount? unpricedOutput = contract.Belt.Ore.PortionOutput.FirstOrDefault(amount =>
+            !contract.Prices.HasPriceFor(amount.Mineral));
 
         if (unpricedOutput is not null)
         {
